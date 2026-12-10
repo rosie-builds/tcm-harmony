@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/tcm-harmony/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/tcm-harmony/_next/static/chunks/1zb04-8u6bow5.js"
+6:I[33013,["$2","$5"],"SiteHeader"]
+7:I[22016,["$2","$5"],""]
+8:I[33013,["$2","$5"],"CtaBand"]
+9:I[33013,["$2","$5"],"SiteFooter"]
+12:I[33013,["$2","$5"],"PageHero"]
+13:I[97367,["$2"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:I[27201,["$2"],"IconMark"]
+:HL["/tcm-harmony/_next/static/chunks/44vqicjazyxuh.css","style"]
+:HL["/tcm-harmony/img/blog-seasons.jpg","image"]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L6",null,{}],["$","main",null,{"children":[["$","$L12",null,{"title":"Eating with the seasons, the Chinese medicine way","lede":"Why winter asks for soups and roots, summer for lighter cooking, and what a Cairo autumn actually looks like on a plate.","crumbs":[{"label":"Blog","href":"/blog/"},{"label":"Wellness"}]}],["$","section",null,{"className":"band band-cream","children":["$","div",null,{"className":"page","children":["$","div",null,{"className":"prose","children":[["$","div",null,{"className":"post-art","style":{"marginBottom":26},"children":["$","img",null,{"src":"/tcm-harmony/img/blog-seasons.jpg","alt":"Eating with the seasons, the Chinese medicine way","width":"800","height":"450"}]}],["$","div",null,{"className":"post-meta","children":["Wellness"," · ","3 November 2026"]}],[["$","p","Chinese diet therapy is ",{"children":"Chinese diet therapy is less about superfoods and more about cooking method and temperature. Winter food is cooked longer and warmer: stews, roots, ginger, lamb. Summer food is lighter and cooler: cucumber, watermelon, mint, brief cooking."}],["$","p","In Cairo the shift is ge",{"children":"In Cairo the shift is gentler than in northern China, but the principle holds. The month between the last hot nights and the first cool mornings is when most people pick up a cough, so that is when we suggest soup at least a few times a week."}],["$","p","Nothing here replaces me",{"children":"Nothing here replaces medical care. If you are managing a condition, bring it to your consultation and we will work around your doctor, not instead of them."}]],["$","p",null,{"className":"lede","style":{"fontSize":13,"marginTop":26},"children":"General information, not medical advice. If you want to talk about your own case, book a consultation."}],["$","div",null,{"style":{"display":"flex","gap":12,"marginTop":24,"flexWrap":"wrap"},"children":[["$","$L7",null,{"href":"/book/","className":"btn btn-primary","children":[["$","svg",null,{"width":16,"height":16,"viewBox":"0 0 32 32","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"5","y":"8","width":"22","height":"18","rx":"2"}],["$","path",null,{"d":"M5 14h22M11 5v5M21 5v5"}]]}],"Book an appointment"]}],["$","$L7",null,{"href":"/blog/","className":"btn btn-outline","children":"Back to the journal"}]]}]]}]}]}],["$","$L8",null,{}]]}],["$","$L9",null,{}]],[["$","script","script-0",{"src":"/tcm-harmony/_next/static/chunks/1zb04-8u6bow5.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$b"}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"eating-with-the-seasons","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"blog","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tcm-harmony/_next/static/chunks/44vqicjazyxuh.css","precedence":"next"}],["$","script","script-0",{"src":"/tcm-harmony/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","$L6",null,{}],["$","main",null,{"children":[["$","section",null,{"className":"band band-cream","children":["$","div",null,{"className":"page","children":["$","div",null,{"className":"card empty","children":[["$","h2",null,{"children":"That page is not here"}],["$","p",null,{"children":"The link may be old. Everything else is still a click away."}],["$","$L7",null,{"href":"/","className":"btn btn-primary","children":"Back to home"}]]}]}]}],["$","$L8",null,{}]]}],["$","$L9",null,{}]],[]]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#123B2C"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Eating with the seasons, the Chinese medicine way — TCM Harmony"}],["$","meta","1",{"name":"description","content":"TCM Harmony is a Traditional Chinese Medicine clinic offering acupuncture, herbal medicine, cupping, Tui Na massage and wellness care in Zamalek, Cairo."}],["$","link","2",{"rel":"icon","href":"/tcm-harmony/icon.svg?icon.0aub3bg4h01z6.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$b"}},"u":"$@1d","b":"J49rs3sW9dA7idtNS5U-S"}
+15:null
+b:300
+1d:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+1c:"$undefined"
+16:"$undefined"

@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"/tcm-harmony/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/tcm-harmony/_next/static/chunks/1zb04-8u6bow5.js"
+6:I[33013,["$2","$5"],"SiteHeader"]
+7:I[22016,["$2","$5"],""]
+8:I[33013,["$2","$5"],"CtaBand"]
+9:I[33013,["$2","$5"],"SiteFooter"]
+12:I[33013,["$2","$5"],"PageHero"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"$Sreact.suspense"
+1f:I[27201,["$2"],"IconMark"]
+:HL["/tcm-harmony/_next/static/chunks/44vqicjazyxuh.css","style"]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L6",null,{}],["$","main",null,{"children":[["$","$L12",null,{"title":"Wellness & Prevention","lede":"Seasonal tune-ups, diet and lifestyle guidance, and short courses that keep a good baseline steady.","crumbs":[{"label":"Services","href":"/services/"},{"label":"Wellness & Prevention"}]}],["$","section",null,{"className":"band band-cream","children":["$","div",null,{"className":"page","children":["$","div",null,{"className":"grid-2","style":{"alignItems":"start"},"children":[["$","div",null,{"className":"prose","children":[[["$","p","Chinese medicine treats ",{"children":"Chinese medicine treats the seasons as different climates for the body. A short course at the change of season, with food and sleep guidance, is how many of our patients avoid the winter of coughs or the summer of exhaustion."}],["$","p","The first visit includes",{"children":"The first visit includes a full intake and a written plan: what to eat, when to rest, which points to press at home, and when to come back."}]],["$","h2",null,{"children":"What it helps with"}],["$","ul",null,{"children":[["$","li","Seasonal change of energy",{"children":"Seasonal change of energy"}],["$","li","Sleep and stress routine",{"children":"Sleep and stress routine"}],["$","li","Preparing for pregnancy",{"children":"Preparing for pregnancy"}],["$","li","Long-term wellbeing",{"children":"Long-term wellbeing"}],["$","li","Support alongside physiotherapy",{"children":"Support alongside physiotherapy"}]]}],["$","p",null,{"className":"lede","style":{"fontSize":13},"children":"This is general information about the treatment, not medical advice for your own condition. Bring your history to the consultation and keep your doctor in the loop."}]]}],["$","aside",null,{"className":"card","children":[["$","span",null,{"className":"service-icon","children":["$","svg",null,{"width":30,"height":30,"viewBox":"0 0 32 32","fill":"none","stroke":"currentColor","strokeWidth":1.4,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"M16 25c-5 0-9-3.5-9-8 0-3 2-5 4-5s4 1.5 5 3.5c1-2 3-3.5 5-3.5s4 2 4 5c0 4.5-4 8-9 8Z"}],["$","path",null,{"d":"M16 15c-2.5-3-2.5-7 0-10 2.5 3 2.5 7 0 10Z"}]]}]}],["$","h3",null,{"style":{"fontSize":22,"marginTop":14},"children":"At a glance"}],["$","div",null,{"className":"summary-rows","style":{"marginTop":16},"children":[["$","div",null,{"className":"summary-row","style":{"color":"var(--muted)","borderColor":"var(--line-soft)"},"children":[["$","span",null,{"children":"Session"}],["$","b",null,{"style":{"color":"var(--green-800)"},"children":[45," minutes"]}]]}],["$","div",null,{"className":"summary-row","style":{"color":"var(--muted)","borderColor":"var(--line-soft)"},"children":[["$","span",null,{"children":"Price"}],["$","b",null,{"style":{"color":"var(--green-800)"},"children":"EGP 480"}]]}],["$","div",null,{"className":"summary-row","style":{"color":"var(--muted)","borderColor":"var(--line-soft)"},"children":[["$","span",null,{"children":"Course"}],["$","b",null,{"style":{"color":"var(--green-800)"},"children":"Usually 4 to 6 sessions"}]]}]]}],["$","$L7",null,{"href":"/book/?service=wellness-prevention","className":"btn btn-primary btn-block","style":{"marginTop":20},"children":["$L13","Book this treatment"]}],"$L14"]}]]}]}]}],"$L15"]}],"$L16"],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$b"}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"wellness-prevention","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"services","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tcm-harmony/_next/static/chunks/44vqicjazyxuh.css","precedence":"next"}],["$","script","script-0",{"src":"/tcm-harmony/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","$L6",null,{}],["$","main",null,{"children":[["$","section",null,{"className":"band band-cream","children":["$","div",null,{"className":"page","children":["$","div",null,{"className":"card empty","children":[["$","h2",null,{"children":"That page is not here"}],["$","p",null,{"children":"The link may be old. Everything else is still a click away."}],["$","$L7",null,{"href":"/","className":"btn btn-primary","children":"Back to home"}]]}]}]}],["$","$L8",null,{}]]}],["$","$L9",null,{}]],[]]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#123B2C"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Wellness & Prevention — TCM Harmony"}],["$","meta","1",{"name":"description","content":"TCM Harmony is a Traditional Chinese Medicine clinic offering acupuncture, herbal medicine, cupping, Tui Na massage and wellness care in Zamalek, Cairo."}],["$","link","2",{"rel":"icon","href":"/tcm-harmony/icon.svg?icon.0aub3bg4h01z6.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1f","3",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$b"}},"u":"$@21","b":"J49rs3sW9dA7idtNS5U-S"}
+22:I[97367,["$2"],"OutletBoundary"]
+13:["$","svg",null,{"width":16,"height":16,"viewBox":"0 0 32 32","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"5","y":"8","width":"22","height":"18","rx":"2"}],["$","path",null,{"d":"M5 14h22M11 5v5M21 5v5"}]]}]
+14:["$","p",null,{"className":"lede","style":{"fontSize":12.5,"marginTop":12},"children":"Free 10-minute call before you book if you would rather talk it through first."}]
+15:["$","$L8",null,{}]
+16:["$","$L9",null,{}]
+17:["$","script","script-0",{"src":"/tcm-harmony/_next/static/chunks/1zb04-8u6bow5.js","async":true}]
+18:["$","$L22",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+b:300
+23:null
+21:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+20:"$undefined"
+19:"$undefined"

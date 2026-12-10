@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/tcm-harmony/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/tcm-harmony/_next/static/chunks/1zb04-8u6bow5.js"
+6:I[33013,["$2","$5"],"SiteHeader"]
+7:I[22016,["$2","$5"],""]
+8:I[33013,["$2","$5"],"CtaBand"]
+9:I[33013,["$2","$5"],"SiteFooter"]
+12:I[33013,["$2","$5"],"PageHero"]
+13:I[97367,["$2"],"OutletBoundary"]
+14:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:I[27201,["$2"],"IconMark"]
+:HL["/tcm-harmony/_next/static/chunks/44vqicjazyxuh.css","style"]
+:HL["/tcm-harmony/img/blog-cupping.jpg","image"]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L6",null,{}],["$","main",null,{"children":[["$","$L12",null,{"title":"About those round marks: what cupping does and does not do","lede":"The marks are not bruises in the usual sense, they are not a sign of how \"toxic\" you are, and they fade in under a week.","crumbs":[{"label":"Blog","href":"/blog/"},{"label":"Cupping"}]}],["$","section",null,{"className":"band band-cream","children":["$","div",null,{"className":"page","children":["$","div",null,{"className":"prose","children":[["$","div",null,{"className":"post-art","style":{"marginBottom":26},"children":["$","img",null,{"src":"/tcm-harmony/img/blog-cupping.jpg","alt":"About those round marks: what cupping does and does not do","width":"800","height":"450"}]}],["$","div",null,{"className":"post-meta","children":["Cupping"," · ","18 November 2026"]}],[["$","p","Cupping leaves round mar",{"children":"Cupping leaves round marks because suction pulls blood to the surface. They range from pale pink to deep purple, and they fade in three to seven days. They are not a measure of how unwell you are, and a darker mark does not mean a better treatment."}],["$","p","What cupping is good for",{"children":"What cupping is good for is tissue: tight upper back, stiff shoulders, the heavy feeling after a long flight or a long week at a desk. It is less useful as a standalone fix for a problem that needs needling or herbal work."}],["$","p","We do not cup over broke",{"children":"We do not cup over broken skin, varicose veins or recent surgery, and we keep the pressure light for anyone on blood thinners."}]],["$","p",null,{"className":"lede","style":{"fontSize":13,"marginTop":26},"children":"General information, not medical advice. If you want to talk about your own case, book a consultation."}],["$","div",null,{"style":{"display":"flex","gap":12,"marginTop":24,"flexWrap":"wrap"},"children":[["$","$L7",null,{"href":"/book/","className":"btn btn-primary","children":[["$","svg",null,{"width":16,"height":16,"viewBox":"0 0 32 32","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"5","y":"8","width":"22","height":"18","rx":"2"}],["$","path",null,{"d":"M5 14h22M11 5v5M21 5v5"}]]}],"Book an appointment"]}],["$","$L7",null,{"href":"/blog/","className":"btn btn-outline","children":"Back to the journal"}]]}]]}]}]}],["$","$L8",null,{}]]}],["$","$L9",null,{}]],[["$","script","script-0",{"src":"/tcm-harmony/_next/static/chunks/1zb04-8u6bow5.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$b"}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"cupping-marks","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"blog","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/tcm-harmony/_next/static/chunks/44vqicjazyxuh.css","precedence":"next"}],["$","script","script-0",{"src":"/tcm-harmony/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","$L6",null,{}],["$","main",null,{"children":[["$","section",null,{"className":"band band-cream","children":["$","div",null,{"className":"page","children":["$","div",null,{"className":"card empty","children":[["$","h2",null,{"children":"That page is not here"}],["$","p",null,{"children":"The link may be old. Everything else is still a click away."}],["$","$L7",null,{"href":"/","className":"btn btn-primary","children":"Back to home"}]]}]}]}],["$","$L8",null,{}]]}],["$","$L9",null,{}]],[]]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#123B2C"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"About those round marks: what cupping does and does not do — TCM Harmony"}],["$","meta","1",{"name":"description","content":"TCM Harmony is a Traditional Chinese Medicine clinic offering acupuncture, herbal medicine, cupping, Tui Na massage and wellness care in Zamalek, Cairo."}],["$","link","2",{"rel":"icon","href":"/tcm-harmony/icon.svg?icon.0aub3bg4h01z6.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","3",{}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$b"}},"u":"$@1d","b":"J49rs3sW9dA7idtNS5U-S"}
+15:null
+b:300
+1d:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+1c:"$undefined"
+16:"$undefined"
